@@ -1,4 +1,5 @@
-```class UserJSON(BaseModel):
+```
+class UserJSON(BaseModel):
     authenticated: bool = True
     name: str = ''
     email: str = ''
